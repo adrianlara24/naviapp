@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.convex.dev)",
+      "Bash(npx gitignore:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(grep:*)",
+      "WebFetch(domain:tanstack.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npm show:*)",
+      "Bash(npm view:*)",
+      "Bash(npx tsc:*)",
+      "Bash(taskkill:*)",
+      "Bash(powershell -Command \"Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force\")"
+    ]
+  }
+}
